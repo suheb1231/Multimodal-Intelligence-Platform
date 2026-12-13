@@ -1,0 +1,21 @@
+student_id,student_name,course_name,date,topic,score
+1,Aarav Sharma,Generative AI,2026-12-01,Prompt Engineering,60
+2,Suheb Khan,Generative AI,2026-12-02,Embeddings,67
+3,Rohan Verma,Data Analytics,2026-12-03,SQL Joins,74
+4,Priya Singh,Machine Learning,2026-12-04,Linear Regression,81
+5,Anjali Gupta,Python,2026-12-05,Functions,88
+6,Arjun Yadav,Generative AI,2026-12-06,Prompt Engineering,95
+7,Ayesha Khan,Generative AI,2026-12-07,Embeddings,61
+8,Rahul Kumar,Data Analytics,2026-12-08,SQL Joins,68
+9,Neha Sharma,Machine Learning,2026-12-09,Linear Regression,75
+10,Aditya Mehta,Python,2026-12-10,Functions,82
+11,Simran Kaur,Generative AI,2026-12-11,Prompt Engineering,89
+12,Faizan Ahmed,Generative AI,2026-12-12,Embeddings,96
+13,Pooja Chauhan,Data Analytics,2026-12-01,SQL Joins,62
+14,Vikram Singh,Machine Learning,2026-12-02,Linear Regression,69
+15,Sana Malik,Python,2026-12-03,Functions,76
+16,Karan Patel,Generative AI,2026-12-04,Prompt Engineering,83
+17,Ishita Verma,Generative AI,2026-12-05,Embeddings,90
+18,Sameer Ali,Data Analytics,2026-12-06,SQL Joins,97
+19,Riya Gupta,Machine Learning,2026-12-07,Linear Regression,63
+20,Aman Kumar,Python,2026-12-08,Functions,70
